@@ -15,7 +15,7 @@
 
 - 🔭 Building **web apps, reusable website components and clones** with React, Next.js and TypeScript
 - 📱 Building mobile apps with **React Native and Expo**
-- 🌱 Currently learning **AWS, Generative AI and cybersecurity**
+- 🌱 Currently learning **Frappe, ERPNext, Generative AI, Prompt Engineering**
 - 🎓 B.Sc. IT graduate (2026), S.M. Shetty College, Mumbai
 - 🤝 Open to **internships, junior frontend roles and collaborations**
 

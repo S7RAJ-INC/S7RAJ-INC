@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/s7raj-inc/s7raj-inc/main/banner.svg" alt="Suraj Patil - Frontend Developer | React & Next.js" width="100%" />
-
+ <img src="https://raw.githubusercontent.com/S7RAJ-INC/S7RAJ-INC/main/banner.png" alt="Suraj Patil - Frontend Developer | React & Next.js" width="100%" />
 <br />
 
 <a href="https://www.linkedin.com/in/suraj-patil-1206b9295"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>

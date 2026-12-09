@@ -61,6 +61,7 @@ An AI-powered mental wellness mobile app with mood tracking, streak analysis, da
 
 ## 🎓 Education
 
+- **M.Sc. Information Technology**, S.M. Shetty College, Mumbai (2026 – 2028).
 - **B.Sc. Information Technology**, S.M. Shetty College, Mumbai (2023 – 2026), 9.10 CGPA
 - **Higher Secondary**, Chandrabhan Sharma College of Arts, Science and Commerce (2021 – 2023)
 - **High School**, Yashodham High School and Jr College (2011 – 2021)

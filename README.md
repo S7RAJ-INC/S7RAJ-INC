@@ -32,7 +32,7 @@
 ## 💼 Experience
 
 ### Front-End Developer Intern | Manschaft IT
-📍 Mumbai, India · 📅 Dec 2026 – Jan 2027 (30-day on-the-job training)
+📍 Mumbai, India · 
 - Building responsive websites and front-end UIs with HTML5, CSS3 and JavaScript
 - Working with Bootstrap and Tailwind CSS, and React.js fundamentals
 - Using Python, Frappe and ERPNext on practical assignments and live projects

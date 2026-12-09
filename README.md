@@ -13,7 +13,6 @@
 
 ## 🚀 About Me
 
-- 💼 Front-End Developer Intern at **Manschaft IT**
 - 🔭 Building **web apps, reusable website components and clones** with React, Next.js and TypeScript
 - 📱 Building mobile apps with **React Native and Expo**
 - 🌱 Currently learning **AWS, Generative AI and cybersecurity**

@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://raw.githubusercontent.com/S7RAJ-INC/S7RAJ-INC/main/banner.png" alt="Suraj Patil - Frontend Developer | React & Next.js" width="100%" />
+ <img src="https://raw.githubusercontent.com/S7RAJ-INC/S7RAJ-INC/main/banner.png?v=2" alt="Suraj Patil - Full Stack Developer | React & Next.js" width="100%" />
 <br />
 
 <a href="https://www.linkedin.com/in/suraj-patil-1206b9295"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -17,20 +17,20 @@
 - 📱 Building mobile apps with **React Native and Expo**
 - 🌱 Currently learning **Frappe, ERPNext, Generative AI, Prompt Engineering**
 - 🎓 B.Sc. IT graduate (2026), S.M. Shetty College, Mumbai
-- 🤝 Open to **internships, junior frontend roles and collaborations**
+- 🤝 Open to **internships, junior full stack roles and collaborations**
 
 ## 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js" />
   <br />
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,git,github,vscode,aws&perline=7" alt="MongoDB, MySQL, Supabase, Git, GitHub, VS Code, AWS" />
+  <img src="https://skillicons.dev/icons?i=python,mongodb,mysql,supabase,git,github,vscode,aws&perline=8" alt="Python, MongoDB, MySQL, Supabase, Git, GitHub, VS Code, AWS" />
 </p>
 
 ## 💼 Experience
 
 ### Front-End Developer Intern | Manschaft IT
-📍 Mumbai, India · 
+📍 Mumbai, India
 - Building responsive websites and front-end UIs with HTML5, CSS3 and JavaScript
 - Working with Bootstrap and Tailwind CSS, and React.js fundamentals
 - Using Python, Frappe and ERPNext on practical assignments and live projects

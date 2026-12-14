@@ -31,7 +31,7 @@
 
 ### Front-End Developer Intern | Manschaft IT
 📍 Mumbai, India
-- Building responsive websites and front-end UIs with HTML5, CSS3 and JavaScript
+- Building responsive websites and front-end UIs with VanillaJS, Python, Ubuntu
 - Working with Bootstrap and Tailwind CSS, and React.js fundamentals
 - Using Python, Frappe and ERPNext on practical assignments and live projects
 - Using Git and GitHub for version control, and troubleshooting UI issues

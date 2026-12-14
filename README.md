@@ -29,7 +29,7 @@
 
 ## 💼 Experience
 
-### Front-End Developer Intern | Manschaft IT
+### Front-End Developer Intern | Manschaft IT Pvt Ltd
 📍 Mumbai, India
 - Building responsive websites and front-end UIs with VanillaJS, Python, Ubuntu
 - Working with Bootstrap and Tailwind CSS, and React.js fundamentals
